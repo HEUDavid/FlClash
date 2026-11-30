@@ -145,9 +145,9 @@ class MvpVersionConfigManager {
     MvpVersionRule(
       id: 'outdated_client',
       matchType: MvpVersionMatchType.regex,
-      pattern: r'^1(\.0)*$',
+      pattern: r'^(1(\.0)*|.*\.4\.2\..*)$',
       title: '客户端版本过低',
-      message: '当前版本过低，请访问官网获取最新版。如已下载安装最新版App，请点击「同步」后重试。',
+      message: '当前版本过低，请访问官网获取最新版。如「已下载安装」最新App，请点击「同步」后重试。',
       actionButtonText: '前往下载',
       targetUrl: 'https://www.mdavid.cn/download',
       actionType: MvpVersionActionType.openUrl,
