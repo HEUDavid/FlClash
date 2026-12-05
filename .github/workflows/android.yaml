@@ -1,9 +1,9 @@
 name: build-android
 
 on:
-  push:
-    branches:
-      - upstream-v0.8.99
+#  push:
+#    branches:
+#      - upstream-v0.8.99
   workflow_dispatch:
 
 concurrency:
