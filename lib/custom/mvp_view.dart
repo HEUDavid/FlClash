@@ -118,7 +118,7 @@ class _CustomMvpViewState extends ConsumerState<CustomMvpView>
                 controller: passwordController,
                 obscureText: true,
                 decoration: const InputDecoration(
-                  hintText: '输入密码',
+                  hintText: '密码',
                 ),
               ),
             ],
@@ -812,7 +812,7 @@ class _MvpQuickInfoCards extends StatelessWidget {
           child: _buildInfoItem(
             icon: AppGlyphs.networkCheck,
             title: '防护',
-            value: isStart ? '已开启' : '未开启',
+            value: isStart ? '已生效' : '未生效',
             isActive: isStart,
           ),
         ),

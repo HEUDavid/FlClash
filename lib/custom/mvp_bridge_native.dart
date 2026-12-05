@@ -105,7 +105,7 @@ class MvpBridge {
       final response = await dio.download(downloadUrl, tempEncryptedPath);
 
       if (response.statusCode != 200) {
-        throw MvpException('文件下载失败，服务器响应: ${response.statusCode}，请检查链接是否有效');
+        throw MvpException('下载失败，服务器响应: ${response.statusCode}，请检查链接是否有效');
       }
 
       final tempFile = File(tempEncryptedPath);
